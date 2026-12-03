@@ -1,0 +1,2491 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --gold: #c6a15b;
+    --dark-gold: #9c783b;
+    --cream: #fffaf0;
+    --burgundy: #642c3b;
+    --text: #5a4437;
+}
+
+body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+}
+
+.section {
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.section-label {
+    color: var(--dark-gold);
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    font-family: 'Cinzel', serif;
+    font-size: 35px;
+    color: var(--burgundy);
+    margin-bottom: 35px;
+}
+
+.ornament {
+    color: var(--gold);
+    font-size: 25px;
+    margin: 20px 0;
+}
+
+
+/* MUSIC BUTTON */
+
+.music-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+    border: 1px solid var(--gold);
+    background: var(--burgundy);
+    color: white;
+    padding: 12px 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 100vh;
+    background:
+        url("https://images.unsplash.com/photo-1519741497674-611481863552?w=1800")
+        center/cover no-repeat;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(30, 15, 20, 0.65),
+        rgba(30, 15, 20, 0.55)
+    );
+}
+
+.hero-content {
+    position: relative;
+    padding: 30px;
+    animation: fadeIn 2s ease;
+}
+
+.welcome {
+    font-size: 16px;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(42px, 8vw, 85px);
+    color: #f5d998;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: white;
+    font-style: italic;
+}
+
+.hero-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-style: italic;
+}
+
+.gold-line {
+    width: 100px;
+    height: 2px;
+    background: var(--gold);
+    margin: 30px auto;
+}
+
+.hero h2 {
+    font-size: 16px;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.hero-date {
+    color: #f5d998;
+    letter-spacing: 5px;
+    font-size: 20px;
+}
+
+.discover-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    border: 1px solid var(--gold);
+    padding: 15px 25px;
+    margin-top: 40px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.4s;
+}
+
+.discover-btn:hover {
+    background: var(--gold);
+    color: #241a14;
+}
+
+
+/* INVITATION */
+
+.invitation {
+    background:
+        radial-gradient(circle at top, #fff 0%, var(--cream) 75%);
+}
+
+.invitation-text {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 2;
+    font-size: 15px;
+}
+
+.couple-names {
+    font-family: 'Cinzel', serif;
+    color: var(--burgundy);
+    font-size: 45px;
+    margin: 30px 0;
+}
+
+.couple-names span {
+    color: var(--gold);
+}
+
+
+/* COUPLE SECTION */
+
+.couple {
+    background: #f4eadd;
+}
+
+.couple-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.person-card {
+    width: 260px;
+}
+
+.person-card img {
+    width: 230px;
+    height: 280px;
+    object-fit: cover;
+    border: 7px solid white;
+    outline: 1px solid var(--gold);
+    border-radius: 150px 150px 10px 10px;
+    box-shadow: 0 8px 25px #b9a48b;
+}
+
+.person-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 27px;
+    color: var(--burgundy);
+    margin-top: 20px;
+}
+
+.person-card p {
+    color: var(--dark-gold);
+}
+
+.heart {
+    color: #b56a72;
+    font-size: 40px;
+}
+
+
+/* COUNTDOWN */
+
+.countdown-section {
+    background: var(--burgundy);
+    color: white;
+}
+
+.countdown-section .section-title {
+    color: #f4dca5;
+}
+
+.countdown-section .section-label {
+    color: #f4dca5;
+}
+
+.countdown-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.count-box {
+    width: 120px;
+    padding: 25px 10px;
+    border: 1px solid var(--gold);
+    background: rgba(255,255,255,0.05);
+}
+
+.count-box span {
+    font-family: 'Cinzel', serif;
+    font-size: 35px;
+    color: #f5d998;
+}
+
+.count-box p {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.count-message {
+    margin-top: 25px;
+    color: #f5d998;
+}
+
+
+/* EVENTS */
+
+.event-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.event-card {
+    background: white;
+    border: 1px solid #ddc18b;
+    padding: 35px 25px;
+    width: 280px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+    transition: 0.4s;
+}
+
+.event-card:hover {
+    transform: translateY(-10px);
+}
+
+.event-icon {
+    font-size: 40px;
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.event-card h3 {
+    color: var(--burgundy);
+    font-family: 'Cinzel', serif;
+    margin-bottom: 20px;
+}
+
+.event-card p {
+    font-size: 13px;
+    line-height: 2;
+}
+
+
+/* GALLERY */
+
+.gallery {
+    background: #f4eadd;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px #c8b49c;
+    transition: 0.4s;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.04);
+}
+
+
+/* VENUE */
+
+.venue-card {
+    max-width: 550px;
+    background: white;
+    padding: 45px 20px;
+    margin: auto;
+    border: 1px solid var(--gold);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.venue-icon {
+    color: var(--gold);
+    font-size: 45px;
+}
+
+.venue-card h3 {
+    font-family: 'Cinzel', serif;
+    color: var(--burgundy);
+    font-size: 25px;
+    margin: 20px 0;
+}
+
+.venue-card p {
+    margin: 12px;
+    font-size: 14px;
+}
+
+.map-btn {
+    display: inline-block;
+    background: var(--burgundy);
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    margin-top: 20px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+
+/* RSVP */
+
+.rsvp {
+    background: #f4eadd;
+}
+
+.rsvp-description {
+    max-width: 550px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+}
+
+#rsvpForm {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#rsvpForm input,
+#rsvpForm select,
+#rsvpForm textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #d6bd8a;
+    background: #fffdf8;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+}
+
+#rsvpForm input:focus,
+#rsvpForm select:focus,
+#rsvpForm textarea:focus {
+    border-color: var(--burgundy);
+}
+
+#rsvpForm textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+.submit-btn {
+    background: var(--burgundy);
+    color: white;
+    padding: 16px;
+    border: none;
+    cursor: pointer;
+    letter-spacing: 3px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: var(--dark-gold);
+}
+
+#rsvpMessage {
+    margin-top: 25px;
+    color: var(--burgundy);
+    font-weight: 500;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #351d25;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+footer h2 {
+    color: #f5d998;
+    font-family: 'Cinzel', serif;
+    font-size: 35px;
+}
+
+footer p {
+    margin-top: 12px;
+}
+
+.footer-date {
+    color: var(--gold);
+    letter-spacing: 4px;
+}
+
+.copyright {
+    margin-top: 30px;
+    font-size: 11px;
+    color: #d3c4c4;
+}
+
+
+/* ANIMATIONS */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .section {
+        padding: 65px 6%;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+
+    .couple-container {
+        gap: 35px;
+    }
+
+    .heart {
+        width: 100%;
+    }
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-container img {
+        height: 300px;
+    }
+
+    .countdown-container {
+        gap: 12px;
+    }
+
+    .count-box {
+        width: 125px;
+    }
+
+    .hero h2 {
+        letter-spacing: 3px;
+    }
+
+    .hero-date {
+        font-size: 16px;
+        letter-spacing: 3px;
+    }
+
+    .music-btn {
+        top: 12px;
+        right: 12px;
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 380px) {
+    .count-box {
+        width: 105px;
+    }
+
+    .count-box span {
+        font-size: 28px;
+    }
+
+    .couple-names {
+        font-size: 33px;
+    }
+}
+
+
+.venue-card {
+    background: linear-gradient(
+        135deg,
+        #e9c4ce,
+        #fff0e5,
+        #f5dfc2,
+        #e9c4ce
+    ) !important;
+
+    border: 2px solid #c6a15b !important;
+    border-radius: 20px !important;
+
+    box-shadow: 0 15px 40px
+        rgba(96, 38, 56, 0.18) !important;
+}
+
+.venue-card h2,
+.venue-card h3 {
+    color: #602638 !important;
+}
+
+.venue-card p {
+    color: #49362b !important;
+}
+
+/* Romantic Couple Name Effects */
+
+#coupleNames {
+    cursor: pointer;
+    transition: filter 0.4s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+#coupleNames:hover {
+    filter: drop-shadow(0 0 15px #e8c675);
+}
+
+/* Heartbeat Animation */
+
+.heartbeat {
+    animation: weddingHeartbeat 0.8s ease;
+}
+
+@keyframes weddingHeartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    25%, 65% {
+        transform: scale(1.08);
+    }
+
+    45% {
+        transform: scale(1);
+    }
+}
+
+/* Floating Hearts and Golden Sparkles */
+
+.love-particle {
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+
+    text-shadow: 0 0 12px currentColor;
+
+    animation: loveBurst 2.5s ease-out forwards;
+}
+
+@keyframes loveBurst {
+    0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(0.3);
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translate(var(--x), var(--y))
+            rotate(var(--rotation))
+            scale(0.7);
+    }
+}
+
+/* Luxury Romantic Popup */
+
+#lovePopup {
+    display: none;
+
+    position: fixed;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 90%;
+    max-width: 420px;
+
+    padding: 40px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #fffaf0,
+        #f5e3c3,
+        #e9c4ce
+    );
+
+    border: 4px double #c6a15b;
+    border-radius: 18px;
+
+    text-align: center;
+    color: #602638;
+
+    box-shadow:
+        0 20px 80px #00000060,
+        0 0 30px #d4af7750;
+
+    z-index: 10000;
+}
+
+#lovePopup.show {
+    display: block;
+    animation: romanticPopup 0.6s ease;
+}
+
+.popup-heart {
+    font-size: 65px;
+    color: #b89145;
+    line-height: 1.2;
+}
+
+#lovePopup h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-style: italic;
+    color: #602638;
+    margin: 15px 0;
+}
+
+#lovePopup p {
+    font-size: 23px;
+    color: #602638;
+    margin: 12px 0;
+}
+
+.popup-date {
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #806039;
+    margin-top: 20px;
+}
+
+@keyframes romanticPopup {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.4);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .heartbeat,
+    .love-particle,
+    #lovePopup.show {
+        animation: none;
+    }
+}
+
+/* Premium Wedding Event Cards */
+
+.event-card {
+    position: relative;
+    overflow: hidden;
+
+    border: 2px solid #c6a15b !important;
+    border-radius: 18px !important;
+
+    padding: 50px 25px;
+
+    box-shadow:
+        0 10px 30px rgba(140, 105, 50, 0.15);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+
+    cursor: pointer;
+}
+
+
+/* Haldi Ceremony - Golden Yellow */
+
+.event-card:nth-child(1) {
+    background: linear-gradient(
+        135deg,
+        #f0cd76,
+        #fff5d7,
+        #f1d394
+    ) !important;
+}
+
+
+/* Wedding Ceremony - Royal Rose Pink */
+
+.event-card:nth-child(2) {
+    background: linear-gradient(
+        135deg,
+        #e6b9c6,
+        #fff2ec,
+        #edcbd3
+    ) !important;
+}
+
+
+/* Wedding Reception - Sage Green */
+
+.event-card:nth-child(3) {
+    background: linear-gradient(
+        135deg,
+        #bdcdb4,
+        #f8f3df,
+        #d4dfc7
+    ) !important;
+}
+
+
+/* Inner Golden Border */
+
+.event-card::before {
+    content: "";
+
+    position: absolute;
+    inset: 8px;
+
+    border: 1px solid #b99a5c;
+    border-radius: 12px;
+
+    pointer-events: none;
+}
+
+
+/* Decorative Golden Corner */
+
+.event-card::after {
+    content: "❦";
+
+    position: absolute;
+    right: 18px;
+    bottom: 12px;
+
+    font-size: 35px;
+    color: #b99a5c;
+    opacity: 0.7;
+
+    pointer-events: none;
+}
+
+
+/* Event Headings */
+
+.event-card h2,
+.event-card h3 {
+    color: #602638 !important;
+    font-weight: 600;
+}
+
+
+/* Event Details */
+
+.event-card p {
+    color: #49362b !important;
+    font-weight: 500;
+    line-height: 1.9;
+}
+
+
+/* Hover Animation */
+
+.event-card:hover {
+    transform: translateY(-12px);
+
+    box-shadow:
+        0 20px 45px rgba(140, 105, 50, 0.25),
+        0 0 20px rgba(198, 161, 91, 0.3);
+}
+
+
+/* Event Icon Animation */
+
+.event-card .event-icon {
+    color: #aa8540;
+    transition: transform 0.5s ease;
+}
+
+.event-card:hover .event-icon {
+    transform: scale(1.3) rotate(15deg);
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    .event-card {
+        padding: 40px 20px;
+    }
+}
+
+/* Luxury Celebration of Love Section */
+
+.celebration-section {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    background: linear-gradient(
+        135deg,
+        #e6c2c8 0%,
+        #fff6e7 40%,
+        #fff6e7 60%,
+        #e5c8a2 100%
+    ) !important;
+
+    padding: 100px 35px !important;
+
+    border: 2px solid #c6a15b;
+    border-radius: 20px;
+
+    margin: 30px 20px;
+
+    box-shadow:
+        0 15px 40px rgba(140, 105, 50, 0.15),
+        inset 0 0 60px rgba(198, 161, 91, 0.12);
+
+    text-align: center;
+}
+
+
+/* Inner Golden Border */
+
+.celebration-section::before {
+    content: "";
+
+    position: absolute;
+    inset: 12px;
+
+    border: 1px solid #c6a15b;
+    border-radius: 12px;
+
+    pointer-events: none;
+}
+
+
+/* Floral Corner Decoration */
+
+
+/* Premium Floral Invitation Section */
+
+.celebration-section {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    background: radial-gradient(
+        ellipse at center,
+        #fffaf0 35%,
+        #f5e4d5 75%,
+        #e9c9c3 100%
+    ) !important;
+
+    padding: 100px 40px !important;
+
+    border: 2px solid #c6a15b;
+    border-radius: 20px;
+}
+
+/* Disable previous background image */
+
+.celebration-section::after {
+    display: none !important;
+}
+
+/* Top Right Flowers */
+
+.flower-top {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+
+    width: 300px;
+    height: 330px;
+
+    background-image: url("images/Top-right\ corner.jpeg");
+    background-size: 440px 440px;
+    background-position: top right;
+    background-repeat: no-repeat;
+
+    clip-path: polygon(
+        0 0, 100% 0, 100% 100%,
+        55% 100%, 55% 45%, 0 45%
+    );
+
+    opacity: 0.9;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Bottom Left Flowers */
+
+.flower-bottom {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+
+    width: 260px;
+    height: 260px;
+
+    background-image: url("images/Bottom-left\ corner.jpeg");
+    background-size: 440px 440px;
+    background-position: bottom left;
+    background-repeat: no-repeat;
+
+    opacity: 0.9;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .celebration-section {
+        padding: 145px 25px !important;
+        margin: 10px 8px !important;
+    }
+
+    .flower-top {
+        width: 135px;
+        height: 145px;
+        background-size: 200px 200px;
+        top: 8px;
+        right: 8px;
+    }
+
+    .flower-bottom {
+        width: 120px;
+        height: 120px;
+        background-size: 200px 200px;
+        bottom: 8px;
+        left: 8px;
+    }
+
+    .celebration-section p {
+        font-size: 15px !important;
+        line-height: 1.8;
+    }
+}
+
+
+
+/* Premium Headings */
+
+.celebration-section h1,
+.celebration-section h2,
+.celebration-section h3 {
+    color: #602638 !important;
+
+    text-shadow:
+        0 2px 3px rgba(255, 255, 255, 0.7);
+}
+
+
+/* Clear Invitation Text */
+
+.celebration-section p {
+    color: #49362b !important;
+
+    font-weight: 500;
+    line-height: 1.9;
+}
+
+
+/* Golden Ampersand */
+
+.celebration-section h1 span,
+.celebration-section h2 span,
+.celebration-section h3 span {
+    color: #b18a43 !important;
+
+    text-shadow:
+        0 0 15px rgba(212, 175, 55, 0.4);
+}
+
+
+/* Golden Ornament Animation */
+
+.celebration-section .ornament {
+    color: #b18a43;
+
+    animation: celebrationGlow 3s ease-in-out infinite;
+}
+
+@keyframes celebrationGlow {
+
+    0%, 100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 2px #d4af37);
+    }
+
+    50% {
+        transform: scale(1.15);
+        filter: drop-shadow(0 0 10px #d4af37);
+    }
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .celebration-section {
+        padding: 65px 25px !important;
+        margin: 15px 8px;
+    }
+
+    .celebration-section::after {
+        background-size: 100px;
+        opacity: 0.3;
+    }
+
+    .celebration-section h1,
+    .celebration-section h2 {
+        overflow-wrap: break-word;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .celebration-section .ornament {
+        animation: none;
+    }
+}
+.celebration-section p {
+    position: relative;
+    color: #49362b !important;
+
+    text-shadow:
+        0 0 8px #fff8ed,
+        0 0 15px #fff8ed;
+}
+
+.celebration-section h1,
+.celebration-section h2,
+.celebration-section h3 {
+    position: relative;
+    color: #602638 !important;
+
+    text-shadow: 0 0 12px #fff8ed;
+}
+@media (max-width: 768px) {
+
+    .celebration-section {
+        padding: 80px 25px !important;
+    }
+
+    .celebration-section::after {
+        background-size: 100% auto;
+        background-position: center;
+        opacity: 0.30;
+    }
+
+    .celebration-section p {
+        font-size: 15px !important;
+        line-height: 1.8;
+    }
+}
+
+/* Celebration of Love Section */
+
+.celebration-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background: radial-gradient(
+        ellipse at center,
+        #fffaf0 40%,
+        #f5e5d5 75%,
+        #e9c9c3 100%
+    ) !important;
+
+    padding: 110px 40px !important;
+    margin: 20px 10px;
+
+    border: 2px solid #c6a15b;
+    border-radius: 20px;
+
+    text-align: center;
+}
+
+
+/* Inner Golden Border */
+
+.celebration-section::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+
+    border: 1px solid #c6a15b;
+    border-radius: 12px;
+
+    pointer-events: none;
+}
+
+
+/* Remove Previous Background */
+
+.celebration-section::after {
+    display: none !important;
+}
+
+
+/* Flower Images */
+
+.celebration-section .flower-top,
+.celebration-section .flower-bottom {
+    position: absolute !important;
+
+    width: 280px !important;
+    height: auto !important;
+
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    clip-path: none !important;
+    mask-image: none !important;
+    transform: none !important;
+
+    z-index: 1 !important;
+    pointer-events: none;
+}
+
+
+/* Top Right Flower */
+
+.celebration-section .flower-top {
+    top: 15px;
+    right: 15px;
+}
+
+
+/* Bottom Left Flower */
+
+.celebration-section .flower-bottom {
+    bottom: 15px;
+    left: 15px;
+}
+
+
+/* Keep Text Above Flowers */
+
+.celebration-section .section-label,
+.celebration-section .section-title,
+.celebration-section .ornament,
+.celebration-section .invitation-text,
+.celebration-section .couple-names {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Heading Colour */
+
+.celebration-section h2 {
+    color: #602638 !important;
+}
+
+
+/* Couple Names */
+
+.celebration-section .couple-names {
+    font-size: clamp(32px, 4vw, 60px);
+}
+
+.celebration-section .couple-names span {
+    color: #b99a5c;
+}
+
+
+/* Invitation Text */
+
+.celebration-section .invitation-text {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+
+    color: #49362b !important;
+    line-height: 1.9;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .celebration-section {
+        padding: 150px 25px !important;
+        margin: 10px 5px;
+    }
+
+    .celebration-section .flower-top,
+    .celebration-section .flower-bottom {
+        width: 130px !important;
+        height: auto !important;
+    }
+
+    .celebration-section .section-title {
+        font-size: 28px !important;
+    }
+
+    .celebration-section .couple-names {
+        font-size: 34px !important;
+    }
+
+    .celebration-section .invitation-text {
+        font-size: 15px !important;
+        line-height: 1.8;
+    }
+}
+
+/* RSVP Success Popup */
+
+.rsvp-success-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(30, 15, 20, 0.75);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 99999;
+}
+
+.rsvp-success-card {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    box-sizing: border-box;
+    padding: 50px 30px;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #efd1ce,
+        #fffaf0,
+        #f3dfbc
+    );
+
+    border: 2px solid #c6a15b;
+    border-radius: 20px;
+
+    box-shadow: 0 20px 80px
+        rgba(0, 0, 0, 0.3);
+
+    animation: rsvpPopupOpen 0.6s ease;
+}
+
+.rsvp-success-card::before {
+    content: "";
+    position: absolute;
+    inset: 10px;
+    border: 1px solid #c6a15b;
+    border-radius: 12px;
+    pointer-events: none;
+}
+
+.success-heart {
+    font-size: 65px;
+    color: #602638;
+    animation: rsvpHeartbeat 1.3s infinite;
+}
+
+.success-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #967438;
+}
+
+.rsvp-success-card h2 {
+    font-family: "Cinzel", serif;
+    font-size: 42px;
+    color: #602638;
+    margin: 15px 0;
+}
+
+.success-ornament {
+    color: #b99a5c;
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+.rsvp-success-card p {
+    color: #49362b;
+    line-height: 1.8;
+}
+
+.rsvp-success-card h3 {
+    font-family: "Cinzel", serif;
+    color: #602638;
+    font-size: 25px;
+    margin: 25px 0;
+}
+
+.rsvp-close-btn {
+    background: #602638;
+    color: white;
+    border: 1px solid #c6a15b;
+    padding: 14px 40px;
+    border-radius: 5px;
+    cursor: pointer;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.rsvp-close-btn:hover {
+    background: #b18a43;
+}
+
+.submit-btn:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+#rsvpMessage {
+    margin-top: 20px;
+    font-weight: 500;
+    text-align: center;
+}
+
+@keyframes rsvpPopupOpen {
+    from {
+        opacity: 0;
+        transform: scale(0.75) translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes rsvpHeartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@media (max-width: 480px) {
+    .rsvp-success-card {
+        padding: 35px 20px;
+    }
+
+    .rsvp-success-card h2 {
+        font-size: 32px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .rsvp-success-card,
+    .success-heart {
+        animation: none;
+    }
+}
+/* Important RSVP Message */
+
+.rsvp-description {
+    max-width: 650px !important;
+    margin: 30px auto 40px !important;
+    padding: 35px 25px !important;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        135deg,
+        #efd1ce,
+        #fffaf0,
+        #f3dfbc
+    );
+
+    border: 2px solid #c6a15b;
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px
+        rgba(96, 38, 56, 0.15);
+
+    text-align: center;
+}
+
+/* Animated Envelope */
+
+.rsvp-alert-icon {
+    font-size: 45px;
+    color: #b18a43;
+    animation: rsvpBounce 1.8s infinite;
+}
+
+/* Mandatory Heading */
+
+.rsvp-description h3 {
+    color: #602638;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 15px 0;
+}
+
+/* Attractive Heading */
+
+.rsvp-description h4 {
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    color: #602638;
+    margin: 15px 0;
+}
+
+.rsvp-description p {
+    color: #49362b;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Compulsory Message Highlight */
+
+.rsvp-compulsory {
+    background: #602638;
+    color: #fff4d6;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.8;
+
+    padding: 18px;
+    margin: 25px 0;
+
+    border: 1px solid #c6a15b;
+    border-radius: 10px;
+
+    animation: rsvpGlow 2.5s infinite;
+}
+
+/* Do Not Skip Message */
+
+.rsvp-description .rsvp-warning {
+    color: #a32638;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+/* Thank You Message */
+
+.rsvp-description .rsvp-thanks {
+    color: #967438;
+    font-style: italic;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+/* Down Arrow Animation */
+
+.rsvp-arrow {
+    font-size: 35px;
+    color: #b18a43;
+    margin-top: 15px;
+    animation: rsvpBounce 1.5s infinite;
+}
+
+@keyframes rsvpBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+@keyframes rsvpGlow {
+    0%, 100% {
+        box-shadow: 0 0 5px #c6a15b55;
+    }
+
+    50% {
+        box-shadow: 0 0 20px #c6a15baa;
+    }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .rsvp-description {
+        padding: 25px 18px !important;
+    }
+
+    .rsvp-description h3 {
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    .rsvp-description h4 {
+        font-size: 23px;
+    }
+
+    .rsvp-description p {
+        font-size: 14px;
+    }
+
+    .rsvp-compulsory {
+        font-size: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .rsvp-alert-icon,
+    .rsvp-arrow,
+    .rsvp-compulsory {
+        animation: none;
+    }
+}
+
+
+/* =========================================
+   COMPLETE MOBILE RESPONSIVE DESIGN
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+input,
+select,
+textarea,
+button {
+    max-width: 100%;
+}
+
+
+/* =========================================
+   TABLET VERSION
+========================================= */
+
+@media screen and (max-width: 1024px) {
+
+    .section {
+        padding: 65px 25px;
+    }
+
+    .hero-content {
+        width: 95%;
+        max-width: 100%;
+        margin: auto;
+    }
+
+    .hero h1 {
+        font-size: clamp(40px, 7vw, 75px);
+    }
+
+    .event-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .event-card {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .venue-card {
+        width: 100%;
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+
+/* =========================================
+   MOBILE VERSION - ANDROID & IPHONE
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* Common Section */
+
+    .section {
+        width: 100%;
+        padding: 50px 18px !important;
+    }
+
+    .section-label {
+        font-size: 11px !important;
+        letter-spacing: 2px !important;
+        line-height: 1.7;
+    }
+
+    .section-title {
+        font-size: 28px !important;
+        line-height: 1.4;
+        margin-bottom: 25px;
+        overflow-wrap: break-word;
+    }
+
+
+    /* Hero Section */
+
+    .hero {
+        width: 100%;
+        min-height: 100vh;
+        min-height: 100svh;
+        height: auto !important;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        padding: 90px 15px 60px;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+
+        position: relative;
+        left: auto !important;
+        right: auto !important;
+
+        margin: auto !important;
+        padding: 10px;
+
+        text-align: center;
+    }
+
+    .hero .welcome {
+        font-size: 12px !important;
+        letter-spacing: 2px;
+    }
+
+    .hero h1 {
+        font-size: clamp(34px, 9vw, 55px) !important;
+        line-height: 1.4;
+        margin: 20px 0;
+        white-space: normal;
+    }
+
+    .hero h1 span {
+        display: block;
+        font-size: 32px;
+    }
+
+    .hero-subtitle {
+        font-size: 18px !important;
+        line-height: 1.6;
+    }
+
+    .hero h2 {
+        font-size: 14px !important;
+        letter-spacing: 3px;
+    }
+
+    .hero-date {
+        font-size: 18px !important;
+        letter-spacing: 3px;
+    }
+
+    .discover-btn {
+        display: inline-block;
+        font-size: 11px !important;
+        padding: 16px 20px !important;
+        letter-spacing: 1.5px;
+    }
+
+
+    /* Celebration of Love */
+
+    #invitation.celebration-section {
+        width: auto !important;
+
+        margin: 10px 8px !important;
+        padding: 135px 20px !important;
+
+        border-radius: 15px;
+        overflow: hidden;
+    }
+
+    #invitation .flower-top,
+    #invitation .flower-bottom {
+        width: 120px !important;
+        height: auto !important;
+        object-fit: contain;
+        pointer-events: none;
+    }
+
+    #invitation .flower-top {
+        top: 10px !important;
+        right: 10px !important;
+    }
+
+    #invitation .flower-bottom {
+        bottom: 10px !important;
+        left: 10px !important;
+    }
+
+    .celebration-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #invitation .invitation-text {
+        font-size: 14px !important;
+        line-height: 1.9;
+    }
+
+    #invitation .couple-names {
+        font-size: 32px !important;
+        line-height: 1.5;
+    }
+
+
+    /* Happy Couple Section */
+
+    .couple-container {
+        display: flex !important;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .person-card {
+        width: 100%;
+        max-width: 300px;
+        margin: auto;
+    }
+
+    .person-card img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .person-card h3 {
+        font-size: 28px;
+    }
+
+    .heart {
+        font-size: 35px;
+        margin: 5px 0;
+    }
+
+
+    /* Countdown Section */
+
+    .countdown-container {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+
+        width: 100%;
+        max-width: 380px;
+        margin: auto;
+    }
+
+    .count-box {
+        width: 100% !important;
+        min-width: 0 !important;
+        padding: 20px 10px !important;
+    }
+
+    .count-box span {
+        font-size: 36px !important;
+    }
+
+    .count-box p {
+        font-size: 13px !important;
+    }
+
+    .count-message {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+
+    /* Wedding Events */
+
+    .event-container {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+
+        width: 100%;
+        max-width: 450px;
+        margin: auto;
+    }
+
+    .event-card {
+        width: 100% !important;
+        min-width: 0 !important;
+        padding: 35px 20px !important;
+        height: auto !important;
+    }
+
+    .event-card h3 {
+        font-size: 23px !important;
+        line-height: 1.5;
+    }
+
+    .event-card p {
+        font-size: 14px !important;
+        line-height: 1.8;
+        overflow-wrap: break-word;
+    }
+
+    .event-icon {
+        font-size: 35px;
+    }
+
+
+    /* Wedding Gallery */
+
+    .gallery-container {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .gallery-container img {
+        width: 100% !important;
+        height: 280px !important;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+
+
+    /* Wedding Reception */
+
+    .venue-card {
+        width: 100% !important;
+        min-width: 0 !important;
+        padding: 35px 20px !important;
+        margin: auto !important;
+    }
+
+    .venue-card h3 {
+        font-size: 24px !important;
+        line-height: 1.5;
+        overflow-wrap: break-word;
+    }
+
+    .venue-card h4 {
+        font-size: 17px !important;
+        line-height: 1.7;
+    }
+
+    .venue-card p {
+        font-size: 14px !important;
+        line-height: 1.8;
+    }
+
+    .map-btn {
+        display: inline-block;
+        padding: 15px 25px !important;
+        font-size: 13px !important;
+        min-height: 48px;
+    }
+
+
+    /* Important RSVP Message */
+
+    .rsvp-description,
+    .rsvp-important {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        padding: 25px 18px !important;
+        margin: 20px auto 30px !important;
+    }
+
+    .rsvp-description h3 {
+        font-size: 14px !important;
+        line-height: 1.7;
+        letter-spacing: 1px;
+    }
+
+    .rsvp-description h4 {
+        font-size: 23px !important;
+    }
+
+    .rsvp-description p {
+        font-size: 14px !important;
+        line-height: 1.8;
+    }
+
+    .rsvp-compulsory {
+        font-size: 14px !important;
+        padding: 15px !important;
+        line-height: 1.8;
+    }
+
+
+    /* RSVP Form */
+
+    #rsvpForm {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: auto !important;
+
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    #rsvpForm input,
+    #rsvpForm select,
+    #rsvpForm textarea {
+        width: 100% !important;
+        min-width: 0;
+        min-height: 52px;
+
+        padding: 15px !important;
+        font-size: 16px !important;
+
+        margin: 0 !important;
+        border-radius: 6px;
+    }
+
+    #rsvpForm textarea {
+        min-height: 130px;
+        resize: vertical;
+    }
+
+    .submit-btn {
+        width: 100% !important;
+        min-height: 52px;
+        padding: 16px !important;
+        font-size: 13px !important;
+        letter-spacing: 1.5px;
+    }
+
+    #rsvpMessage {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+
+    /* Music Button */
+
+    .music-btn {
+        position: fixed;
+        top: 12px !important;
+        right: 10px !important;
+
+        font-size: 11px !important;
+        padding: 10px 15px !important;
+
+        min-height: 44px;
+        border-radius: 30px;
+        z-index: 9999;
+    }
+
+
+    /* Romantic Love Popup */
+
+    #lovePopup {
+        width: 90% !important;
+        max-width: 350px !important;
+        max-height: 85vh;
+        overflow-y: auto;
+
+        padding: 30px 20px !important;
+    }
+
+    #lovePopup h2 {
+        font-size: 25px !important;
+    }
+
+    #lovePopup p {
+        font-size: 17px !important;
+    }
+
+
+    /* RSVP Thank You Popup */
+
+    .rsvp-success-overlay {
+        padding: 15px !important;
+    }
+
+    .rsvp-success-card {
+        width: 100% !important;
+        max-width: 380px;
+        max-height: 85vh;
+        overflow-y: auto;
+
+        padding: 30px 20px !important;
+    }
+
+    .rsvp-success-card h2 {
+        font-size: 30px !important;
+    }
+
+    .rsvp-success-card p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+
+    /* Footer */
+
+    footer {
+        padding: 45px 20px !important;
+        text-align: center;
+    }
+
+    footer h2 {
+        font-size: 30px !important;
+    }
+
+    footer p {
+        font-size: 14px !important;
+        line-height: 1.8;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE SCREENS
+========================================= */
+
+@media screen and (max-width: 360px) {
+
+    .section {
+        padding: 40px 12px !important;
+    }
+
+    .section-title {
+        font-size: 24px !important;
+    }
+
+    .hero h1 {
+        font-size: 34px !important;
+    }
+
+    #invitation .couple-names {
+        font-size: 27px !important;
+    }
+
+    #invitation .flower-top,
+    #invitation .flower-bottom {
+        width: 100px !important;
+    }
+
+    .event-card,
+    .venue-card {
+        padding: 25px 15px !important;
+    }
+
+    .rsvp-description h4 {
+        font-size: 20px !important;
+    }
+}
+
+
+
+/* =====================================
+   THANK YOU & FAMILY BLESSINGS
+===================================== */
+
+.thankyou-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    padding: 90px 30px !important;
+    text-align: center;
+
+    background: radial-gradient(
+        ellipse at center,
+        #fffaf0 20%,
+        #f5e5d2 65%,
+        #e8c7c4 100%
+    ) !important;
+
+    border-top: 2px solid #c6a15b;
+    border-bottom: 2px solid #c6a15b;
+}
+
+/* Luxury Golden Border */
+
+.thankyou-section::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+
+    border: 1px solid #c6a15b;
+    border-radius: 12px;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Golden Ornament */
+
+.thankyou-ornament {
+    color: #b18a43;
+    font-size: 28px;
+    margin: 20px 0;
+}
+
+/* Thank You Heading */
+
+.thankyou-title {
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-size: clamp(48px, 7vw, 85px);
+    font-weight: 500;
+    color: #602638;
+
+    margin: 15px 0 25px;
+}
+
+/* Thank You Message */
+
+.thankyou-message {
+    max-width: 750px;
+    margin: 0 auto 30px;
+
+    font-size: 17px;
+    line-height: 1.9;
+    color: #49362b;
+}
+
+/* Golden Divider */
+
+.thankyou-line {
+    width: 100px;
+    height: 1px;
+    background: #c6a15b;
+    margin: 35px auto;
+}
+
+/* Parents Heading */
+
+.parents-heading {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(25px, 4vw, 36px);
+    color: #602638;
+
+    margin: 30px 0;
+}
+
+/* Parents Container */
+
+.parents-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 30px;
+    max-width: 850px;
+    margin: 40px auto;
+}
+
+/* Individual Parent Cards */
+
+.parent-card {
+    position: relative;
+
+    background: linear-gradient(
+        145deg,
+        #fffaf0,
+        #f4dfcb,
+        #f1d8d4
+    );
+
+    border: 1px solid #c6a15b;
+    border-radius: 16px;
+
+    padding: 40px 25px;
+
+    box-shadow: 0 10px 30px
+        rgba(96, 38, 56, 0.12);
+
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.parent-card::before {
+    content: "";
+    position: absolute;
+    inset: 7px;
+
+    border: 1px solid #c6a15b80;
+    border-radius: 11px;
+
+    pointer-events: none;
+}
+
+@media (hover: hover) {
+
+    .parent-card:hover {
+        transform: translateY(-7px);
+
+        box-shadow: 0 18px 40px
+            rgba(96, 38, 56, 0.20);
+    }
+}
+
+/* Parents Icon */
+
+.parent-icon {
+    font-size: 45px;
+    color: #b18a43;
+    margin-bottom: 15px;
+}
+
+.parent-label {
+    color: #967438;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+
+    margin-bottom: 25px;
+}
+
+/* Parent Names */
+
+.parent-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    font-weight: 500;
+    color: #602638;
+
+    line-height: 1.5;
+    overflow-wrap: break-word;
+}
+
+.parent-and {
+    color: #b18a43;
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+/* Family Message */
+
+.family-message {
+    max-width: 700px;
+    margin: 35px auto;
+
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    font-style: italic;
+    color: #49362b;
+
+    line-height: 1.8;
+}
+
+/* Animated Heart */
+
+.thankyou-heart {
+    font-size: 65px;
+    color: #602638;
+
+    animation: familyHeartbeat 1.8s infinite;
+}
+
+/* Couple Names */
+
+.thankyou-names {
+    font-family: "Cinzel", serif;
+    font-size: clamp(32px, 6vw, 60px);
+    color: #602638;
+
+    margin: 20px 0;
+}
+
+.thankyou-names span {
+    color: #b18a43;
+}
+
+/* Forever Message */
+
+.forever-message {
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    font-style: italic;
+    color: #967438;
+
+    line-height: 1.8;
+}
+
+.thankyou-date {
+    font-size: 18px;
+    letter-spacing: 5px;
+    color: #602638;
+
+    margin: 25px 0;
+}
+
+.family-signature {
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #967438;
+    margin-top: 20px;
+}
+
+/* Heart Animation */
+
+@keyframes familyHeartbeat {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.18);
+    }
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .thankyou-section {
+        padding: 55px 20px !important;
+    }
+
+    .thankyou-title {
+        font-size: 48px;
+    }
+
+    .thankyou-message {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .parents-heading {
+        font-size: 25px;
+        line-height: 1.5;
+    }
+
+    .parents-container {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 20px;
+        width: 100%;
+        max-width: 380px;
+        margin: 25px auto;
+    }
+
+    .parent-card {
+        padding: 30px 18px;
+    }
+
+    .parent-card h3 {
+        font-size: 23px;
+    }
+
+    .parent-label {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .family-message {
+        font-size: 17px;
+    }
+
+    .thankyou-names {
+        font-size: 32px;
+    }
+
+    .forever-message {
+        font-size: 16px;
+    }
+
+    .thankyou-date {
+        font-size: 15px;
+        letter-spacing: 3px;
+    }
+
+    .family-signature {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .thankyou-heart {
+        animation: none;
+    }
+
+    .parent-card {
+        transition: none;
+    }
+}
