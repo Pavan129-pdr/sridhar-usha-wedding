@@ -1,170 +1,256 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <!-- WhatsApp Wedding Invitation Preview -->
 
-<meta property="og:type" content="website">
+    <meta property="og:type" content="website">
 
-<meta property="og:title"
-      content="Sridhar & Usha | Wedding Invitation">
+    <meta property="og:title"
+          content="Sridhar & Usha | Wedding Invitation">
 
-<meta property="og:description"
-      content="Together with our beloved families, we cordially invite you to our Wedding Reception on 20th December 2026 at 6:30 PM, Vemagiri.">
+    <meta property="og:description"
+          content="Together with our beloved families, we cordially invite you to our Wedding Reception on 20th December 2026 at 6:30 PM, Vemagiri.">
 
-<meta property="og:url"
-      content="https://pavan129-pdr.github.io/sridhar-usha-wedding/">
+    <meta property="og:url"
+          content="https://pavan129-pdr.github.io/sridhar-usha-wedding/">
 
-<meta property="og:image"
-      content="https://pavan129-pdr.github.io/sridhar-usha-wedding/wedding-preview.png">
+    <meta property="og:image"
+          content="https://pavan129-pdr.github.io/sridhar-usha-wedding/wedding-preview.png">
 
-<meta property="og:image:width" content="1200">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
 
-<meta property="og:image:height" content="630">
-
-<meta property="og:image:type" content="image/jpeg">
-
-<meta property="og:site_name"
-      content="Sridhar & Usha Wedding">
-
+    <meta property="og:site_name"
+          content="Sridhar & Usha Wedding">
 
     <title>Sridhar & Usha | Wedding Invitation</title>
 
     <link rel="stylesheet" href="style.css">
 
     <!-- Google Fonts -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Automatic Image Extension Correction -->
+
+    <script>
+
+        function retryWeddingImage(img) {
+
+            const original =
+                img.dataset.originalSrc ||
+                img.getAttribute("src");
+
+            img.dataset.originalSrc = original;
+
+            const match =
+                original.match(/^(.*)\.(png|webp|jpg|jpeg)$/i);
+
+            if (!match) {
+                img.onerror = null;
+                return;
+            }
+
+            const extensions = ["webp", "png", "jpg", "jpeg"]
+                .filter(ext => ext !== match[2].toLowerCase());
+
+            const attempt =
+                Number(img.dataset.imageAttempt || 0);
+
+            if (attempt >= extensions.length) {
+
+                img.onerror = null;
+
+                console.warn(
+                    "Image not found. Check filename:",
+                    original
+                );
+
+                return;
+            }
+
+            img.dataset.imageAttempt =
+                String(attempt + 1);
+
+            img.src = match[1] + "." + extensions[attempt];
+
+        }
+
+    </script>
+
 </head>
 
 <body>
 
     <!-- Background Music -->
+
     <audio id="weddingMusic" loop>
         <source src="music/wedding.mp3.mp3" type="audio/mpeg">
     </audio>
 
-    <button id="musicButton" class="music-btn" aria-label="Play background music">
+    <button id="musicButton"
+            class="music-btn"
+            aria-label="Play background music">
+
         ♫ Play Music
+
     </button>
 
+
     <!-- Hero Section -->
-<section class="hero">
 
-    <div class="hero-overlay"></div>
+    <section class="hero">
 
-    <div class="hero-content">
+        <div class="hero-overlay"></div>
 
-        <p class="welcome">I CORDIALLY INVITE YOU</p>
+        <div class="hero-content">
 
-        <div class="ornament">✦ ❀ ✦</div>
+            <p class="welcome">
+                I CORDIALLY INVITE YOU
+            </p>
 
-        <h1 id="coupleNames"
-            role="button"
-            tabindex="0">
+            <div class="ornament">
+                ✦ ❀ ✦
+            </div>
 
-            Sridhar <span>&amp;</span> Usha
+            <h1 id="coupleNames"
+                role="button"
+                tabindex="0">
 
-        </h1>
+                Sridhar <span>&amp;</span> Usha
 
-        <p class="hero-subtitle">
-            Two Souls, One Beautiful Journey
-        </p>
+            </h1>
 
-        <div class="gold-line"></div>
+            <p class="hero-subtitle">
+                Two Souls, One Beautiful Journey
+            </p>
 
-        <h2>ARE GETTING MARRIED</h2>
+            <div class="gold-line"></div>
 
-        <p class="hero-date">
-            DECEMBER 18, 2026
-        </p>
+            <h2>ARE GETTING MARRIED</h2>
 
-        <a href="#invitation" class="discover-btn">
-            DISCOVER OUR INVITATION ↓
-        </a>
+            <p class="hero-date">
+                DECEMBER 18, 2026
+            </p>
 
-    </div>
+            <a href="#invitation" class="discover-btn">
 
-</section>
+                DISCOVER OUR INVITATION ↓
 
+            </a>
 
-  
-<!-- Invitation Section -->
-
-<section id="invitation" class="section celebration-section">
-
-    <!-- Top Right Flower -->
-
-    <img src="images/flower-top.png"
-     class="flower-top"
-     alt="">
-
-<img src="images/flower-bottom.png"
-     class="flower-bottom"
-     alt="">
-
-    <!-- Invitation Content -->
-
-    <div class="celebration-content">
-
-        <p class="section-label">
-            THE BEGINNING OF FOREVER
-        </p>
-
-        <h2 class="section-title">
-            A Celebration of Love
-        </h2>
-
-        <div class="ornament">
-            ❀ ✦ ❀
         </div>
 
-        <p class="invitation-text">
-            With the blessings of our parents and the love
-            of our families, we joyfully invite you to join
-            us as we begin a beautiful new chapter of our lives.
-        </p>
+    </section>
 
-        <h2 class="couple-names">
-            Sridhar <span>&amp;</span> Usha
-        </h2>
 
-        <p class="invitation-text">
-            Request the honour of your presence at our
-            wedding celebration.
-        </p>
+    <!-- Invitation Section -->
 
-    </div>
+    <section id="invitation"
+             class="section celebration-section">
 
-</section>
+        <img src="images/flower-top.png"
+             onerror="retryWeddingImage(this)"
+             class="flower-top"
+             alt="">
 
+        <img src="images/flower-bottom.png"
+             onerror="retryWeddingImage(this)"
+             class="flower-bottom"
+             alt="">
+
+        <div class="celebration-content">
+
+            <p class="section-label">
+                THE BEGINNING OF FOREVER
+            </p>
+
+            <h2 class="section-title">
+                A Celebration of Love
+            </h2>
+
+            <div class="ornament">
+                ❀ ✦ ❀
+            </div>
+
+            <p class="invitation-text">
+
+                With the blessings of our parents and the love
+                of our families, we joyfully invite you to join
+                us as we begin a beautiful new chapter of our lives.
+
+            </p>
+
+            <h2 class="couple-names">
+                Sridhar <span>&amp;</span> Usha
+            </h2>
+
+            <p class="invitation-text">
+
+                Request the honour of your presence at our
+                wedding celebration.
+
+            </p>
+
+        </div>
+
+    </section>
 
 
     <!-- Couple Section -->
+
     <section class="couple section">
 
-        <p class="section-label">MADE FOR EACH OTHER</p>
+        <p class="section-label">
+            MADE FOR EACH OTHER
+        </p>
 
-        <h2 class="section-title">The Happy Couple</h2>
+        <h2 class="section-title">
+            The Happy Couple
+        </h2>
 
         <div class="couple-container">
 
+            <!-- Groom Photo -->
+
             <div class="person-card">
-                <img src="images/Maroon-shirted groom on a floral stage-1.png" alt="Wedding couple">
+
+                <img src="images/Maroon-shirted groom on a floral stage-1.png"
+                     onerror="retryWeddingImage(this)"
+                     alt="Sridhar">
+
                 <h3>Sridhar</h3>
+
                 <p>The Groom</p>
+
             </div>
 
             <div class="heart">♥</div>
 
+            <!-- Bride Photo -->
+
             <div class="person-card">
-                <img src="images/Bride in a maroon and gold saree-2.png" alt="Wedding couple">
+
+                <img src="images/Bride in a maroon and gold saree-2.png"
+                     onerror="retryWeddingImage(this)"
+                     alt="Usha">
+
                 <h3>Usha</h3>
+
                 <p>The Bride</p>
+
             </div>
 
         </div>
@@ -173,32 +259,49 @@
 
 
     <!-- Countdown Section -->
+
     <section class="countdown-section section">
 
-        <p class="section-label">SAVE THE DATE</p>
+        <p class="section-label">
+            SAVE THE DATE
+        </p>
 
-        <h2 class="section-title">Counting Down to Forever</h2>
+        <h2 class="section-title">
+            Counting Down to Forever
+        </h2>
 
         <div class="countdown-container">
 
             <div class="count-box">
+
                 <span id="days">00</span>
+
                 <p>Days</p>
+
             </div>
 
             <div class="count-box">
+
                 <span id="hours">00</span>
+
                 <p>Hours</p>
+
             </div>
 
             <div class="count-box">
+
                 <span id="minutes">00</span>
+
                 <p>Minutes</p>
+
             </div>
 
             <div class="count-box">
+
                 <span id="seconds">00</span>
+
                 <p>Seconds</p>
+
             </div>
 
         </div>
@@ -208,37 +311,75 @@
     </section>
 
 
-    <!-- Events Section -->
+    <!-- Wedding Events Section -->
+
     <section class="events section">
 
-        <p class="section-label">JOIN OUR CELEBRATION</p>
+        <p class="section-label">
+            JOIN OUR CELEBRATION
+        </p>
 
-        <h2 class="section-title">Wedding Events</h2>
+        <h2 class="section-title">
+            Wedding Events
+        </h2>
 
         <div class="event-container">
 
+            <!-- Haldi Ceremony -->
+
             <div class="event-card">
+
                 <div class="event-icon">✿</div>
+
                 <h3>Haldi Ceremony</h3>
+
                 <p>December 17, 2026</p>
+
                 <p>10:00 AM onwards</p>
+
                 <p>Family Residence</p>
+
             </div>
 
+
+            <!-- Wedding Ceremony -->
+
             <div class="event-card">
+
                 <div class="event-icon">❀</div>
+
                 <h3>Wedding Ceremony</h3>
+
                 <p>December 18, 2026</p>
+
                 <p>10:30 AM onwards</p>
-                <p>Sri Veera Venkata Sathyanarayana Swamy Vari Devasthanam Annavaram</p>
+
+                <p>
+                    Sri Veera Venkata Sathyanarayana Swamy
+                    Vari Devasthanam Annavaram
+                </p>
+
             </div>
 
+
+            <!-- Wedding Reception -->
+
             <div class="event-card">
+
                 <div class="event-icon">✧</div>
+
                 <h3>Wedding Reception</h3>
+
                 <p>December 20, 2026</p>
+
                 <p>6:30 PM onwards</p>
-                <p>Zilla Parishad High School, Opposite Ground, Vemagiri, Andhra Pradesh, India.</p>
+
+                <p>
+                    Zilla Parishad High School,
+                    Opposite Ground,
+                    Vemagiri, Andhra Pradesh, India.
+                </p>
+
             </div>
 
         </div>
@@ -246,49 +387,80 @@
     </section>
 
 
-    <!-- Gallery Section -->
+    <!-- Wedding Gallery Section -->
+
     <section class="gallery section">
 
-        <p class="section-label">OUR BEAUTIFUL MOMENTS</p>
+        <p class="section-label">
+            OUR BEAUTIFUL MOMENTS
+        </p>
 
-        <h2 class="section-title">Wedding Gallery</h2>
+        <h2 class="section-title">
+            Wedding Gallery
+        </h2>
 
         <div class="gallery-container">
 
-            <img src="images/Elegant plum wedding couple portrait.png" alt="Wedding decoration">
+            <!-- Gallery Image 1 -->
 
-            <img src="images/Peacock teal wedding couple portrait.png" alt="Wedding celebration">
+            <img src="images/Elegant plum wedding couple portrait.webp"
+                 onerror="retryWeddingImage(this)"
+                 alt="Sridhar and Usha Wedding Portrait">
 
-            <img src="images/Maroon wedding attire recolor.png" alt="Wedding flowers">
+
+            <!-- Gallery Image 2 -->
+
+            <img src="images/Peacock teal wedding couple portrait.webp"
+                 onerror="retryWeddingImage(this)"
+                 alt="Wedding Couple in Peacock Teal Attire">
+
+
+            <!-- Gallery Image 3 -->
+
+            <img src="images/Maroon wedding attire recolor.webp"
+                 onerror="retryWeddingImage(this)"
+                 alt="Wedding Couple in Maroon Attire">
 
         </div>
 
     </section>
 
 
-    <!-- Venue Section -->
+    <!-- Wedding Venue Section -->
+
     <section class="venue section">
 
-        <p class="section-label">CELEBRATE WITH US</p>
+        <p class="section-label">
+            CELEBRATE WITH US
+        </p>
 
-        <h2 class="section-title">Wedding Reception</h2>
+        <h2 class="section-title">
+            Wedding Reception
+        </h2>
 
         <div class="venue-card">
 
             <div class="venue-icon">⌖</div>
 
-            <h3>Zilla Parishad High School, Opposite Ground</h3>
+            <h3>
+                Zilla Parishad High School, Opposite Ground
+            </h3>
 
-            <h4>Vemagiri, Andhra Pradesh, India.</h4>
+            <h4>
+                Vemagiri, Andhra Pradesh, India.
+            </h4>
 
-            <p>December 20, 2026 | 06:30 PM</p>
+            <p>
+                December 20, 2026 | 06:30 PM
+            </p>
 
-            <a
-                href="https://www.google.com/maps/dir/17.0171158,81.7677637/Zilla+Parishad+High+School+,+VEMAGIRI,+WQCR%2BPRH,+Vemagiri,+Andhra+Pradesh+533125/@16.9699083,81.7431779,13z/data=!3m1!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x3a37bd23bcc0c6f3:0xe321071fa674ca5f!2m2!1d81.7921115!2d16.9218161?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D"
-                target="_blank"
-                rel="noopener"
-                class="map-btn">
+            <a href="https://www.google.com/maps/dir/17.0171158,81.7677637/Zilla+Parishad+High+School+,+VEMAGIRI,+WQCR%2BPRH,+Vemagiri,+Andhra+Pradesh+533125/@16.9699083,81.7431779,13z/data=!3m1!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x3a37bd23bcc0c6f3:0xe321071fa674ca5f!2m2!1d81.7921115!2d16.9218161?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D"
+               target="_blank"
+               rel="noopener"
+               class="map-btn">
+
                 VIEW LOCATION
+
             </a>
 
         </div>
@@ -297,82 +469,104 @@
 
 
     <!-- RSVP Section -->
+
     <section class="rsvp section">
 
-        <p class="section-label">WE WOULD LOVE TO SEE YOU</p>
+        <p class="section-label">
+            WE WOULD LOVE TO SEE YOU
+        </p>
 
-        <h2 class="section-title">Kindly RSVP</h2>
+        <h2 class="section-title">
+            Kindly RSVP
+        </h2>
 
         <div class="rsvp-description">
 
-    <div class="rsvp-alert-icon">✉</div>
+            <div class="rsvp-alert-icon">
+                ✉
+            </div>
 
-    <h3>✦ IMPORTANT — RSVP IS MANDATORY ✦</h3>
+            <h3>
+                ✦ IMPORTANT — RSVP IS MANDATORY ✦
+            </h3>
 
-    <h4>Your Response Matters to Us!</h4>
+            <h4>
+                Your Response Matters to Us!
+            </h4>
 
-    <p>
-        To help us plan our wedding arrangements,
-        we kindly request all invited guests to
-        complete the RSVP form below.
-    </p>
+            <p>
 
-    <div class="rsvp-compulsory">
-        Whether you are attending or not,
-        please make sure to submit your response.
-    </div>
+                To help us plan our wedding arrangements,
+                we kindly request all invited guests to
+                complete the RSVP form below.
 
-    <p class="rsvp-warning">
-        Please do not skip this form.
-    </p>
+            </p>
 
-    <p class="rsvp-thanks">
-        Thank you for your love and cooperation!
-    </p>
+            <div class="rsvp-compulsory">
 
-    <div class="rsvp-arrow">↓</div>
+                Whether you are attending or not,
+                please make sure to submit your response.
 
-</div>
+            </div>
+
+            <p class="rsvp-warning">
+                Please do not skip this form.
+            </p>
+
+            <p class="rsvp-thanks">
+                Thank you for your love and cooperation!
+            </p>
+
+            <div class="rsvp-arrow">↓</div>
+
+        </div>
+
+
+        <!-- RSVP Form -->
+
         <form id="rsvpForm">
 
-            <input
-                type="text"
-                id="guestName"
-                placeholder="Your Full Name"
-                required>
+            <input type="text"
+                   id="guestName"
+                   placeholder="Your Full Name"
+                   required>
 
-            <input
-                type="email"
-                id="guestEmail"
-                placeholder="Your Email Address"
-                required>
+            <input type="email"
+                   id="guestEmail"
+                   placeholder="Your Email Address"
+                   required>
 
             <select id="attendance" required>
-                <option value="">Will you attend?</option>
+
+                <option value="">
+                    Will you attend?
+                </option>
+
                 <option value="Yes, I will attend">
                     Yes, I will attend
                 </option>
+
                 <option value="Sorry, I cannot attend">
                     Sorry, I cannot attend
                 </option>
+
             </select>
 
-            <input
-                type="number"
-                id="guests"
-                placeholder="Number of Guests"
-                min="1"
-                max="20"
-                value="1"
-                required>
+            <input type="number"
+                   id="guests"
+                   placeholder="Number of Guests"
+                   min="1"
+                   max="20"
+                   value="1"
+                   required>
 
-            <textarea
-                id="guestMessage"
-                placeholder="Your wishes for the couple (optional)">
-            </textarea>
+            <textarea id="guestMessage"
+                      placeholder="Your wishes for the couple (optional)"></textarea>
 
             <button type="submit" class="submit-btn">
+
                 SUBMIT RSVP
+
             </button>
 
         </form>
@@ -382,111 +576,127 @@
     </section>
 
 
-<!-- Thank You & Family Blessings Section -->
+    <!-- Thank You & Family Blessings Section -->
 
-<section class="thankyou-section section">
+    <section class="thankyou-section section">
 
-    <p class="section-label">
-        WITH LOVE &amp; GRATITUDE
-    </p>
+        <p class="section-label">
+            WITH LOVE &amp; GRATITUDE
+        </p>
 
-    <div class="thankyou-ornament">
-        ❀ ✦ ❀
-    </div>
+        <div class="thankyou-ornament">
+            ❀ ✦ ❀
+        </div>
 
-    <h2 class="thankyou-title">
-        Thank You
-    </h2>
+        <h2 class="thankyou-title">
+            Thank You
+        </h2>
 
-    <p class="thankyou-message">
-        Your presence, love and blessings are the most
-        precious gifts we could ever receive as we
-        begin our beautiful journey together.
-    </p>
+        <p class="thankyou-message">
 
-    <div class="thankyou-line"></div>
+            Your presence, love and blessings are the most
+            precious gifts we could ever receive as we
+            begin our beautiful journey together.
 
-    <h3 class="parents-heading">
-        With the Blessings of Our Parents
-    </h3>
+        </p>
 
-    <div class="parents-container">
+        <div class="thankyou-line"></div>
 
-        <!-- Groom's Parents -->
+        <h3 class="parents-heading">
+            With the Blessings of Our Parents
+        </h3>
 
-        <div class="parent-card">
+        <div class="parents-container">
 
-            <div class="parent-icon">♡</div>
+            <!-- Groom's Parents -->
 
-            <p class="parent-label">
-                GROOM'S PARENTS
-            </p>
+            <div class="parent-card">
 
-            <h3>Mr. Guduri Venkateswarao</h3>
+                <div class="parent-icon">♡</div>
 
-            <div class="parent-and">&amp;</div>
+                <p class="parent-label">
+                    GROOM'S PARENTS
+                </p>
 
-            <h3>Mrs. Guduri Nagamani</h3>
+                <h3>Mr. Guduri Venkateswarao</h3>
+
+                <div class="parent-and">&amp;</div>
+
+                <h3>Mrs. Guduri Nagamani</h3>
+
+            </div>
+
+
+            <!-- Bride's Parents -->
+
+            <div class="parent-card">
+
+                <div class="parent-icon">♡</div>
+
+                <p class="parent-label">
+                    BRIDE'S PARENTS
+                </p>
+
+                <h3>Mr. Dommeti Srinivasarao</h3>
+
+                <div class="parent-and">&amp;</div>
+
+                <h3>
+                    Mrs. Dommeti Satya Dhana Lakshmi
+                </h3>
+
+            </div>
 
         </div>
 
-        <!-- Bride's Parents -->
+        <p class="family-message">
 
-        <div class="parent-card">
+            Together with our families, we eagerly
+            look forward to celebrating this special
+            occasion with you.
 
-            <div class="parent-icon">♡</div>
+        </p>
 
-            <p class="parent-label">
-                BRIDE'S PARENTS
-            </p>
+        <div class="thankyou-heart">♡</div>
 
-            <h3>Mr. Dommeti Srinivasarao</h3>
+        <h2 class="thankyou-names">
+            Sridhar <span>&amp;</span> Usha
+        </h2>
 
-            <div class="parent-and">&amp;</div>
+        <p class="forever-message">
 
-            <h3>Mrs. Dommeti Satya Dhana Lakshmi</h3>
+            Two Hearts • Two Families • One Forever
 
+        </p>
+
+        <p class="thankyou-date">
+
+            18 • 12 • 2026
+
+        </p>
+
+        <div class="thankyou-ornament">
+            ━━━ ❀ ━━━
         </div>
 
-    </div>
+        <p class="family-signature">
 
-    <p class="family-message">
-        Together with our families, we eagerly
-        look forward to celebrating this special
-        occasion with you.
-    </p>
+            With Love, From Both Our Families
 
-    <div class="thankyou-heart">♡</div>
+        </p>
 
-    <h2 class="thankyou-names">
-        Sridhar <span>&amp;</span> Usha
-    </h2>
-
-    <p class="forever-message">
-        Two Hearts • Two Families • One Forever
-    </p>
-
-    <p class="thankyou-date">
-        18 • 12 • 2026
-    </p>
-
-    <div class="thankyou-ornament">
-        ━━━ ❀ ━━━
-    </div>
-
-    <p class="family-signature">
-        With Love, From Both Our Families
-    </p>
-
-</section>
+    </section>
 
 
     <!-- Footer -->
+
     <footer>
 
-        <div class="ornament">✦ ❀ ✦</div>
+        <div class="ornament">
+            ✦ ❀ ✦
+        </div>
 
-        <h2>Sridhar & Usha</h2>
+        <h2>Sridhar &amp; Usha</h2>
 
         <p>Forever Begins Here ❤️</p>
 
@@ -495,27 +705,35 @@
         </p>
 
         <p class="copyright">
+
             Made with Love for Our Special Day
+
         </p>
 
     </footer>
+
+
     <!-- Romantic Love Popup -->
 
-<div id="lovePopup">
+    <div id="lovePopup">
 
-    <div class="popup-heart">♡</div>
+        <div class="popup-heart">♡</div>
 
-    <h2>Two Hearts, One Forever</h2>
+        <h2>Two Hearts, One Forever</h2>
 
-    <p>Sridhar &amp; Usha</p>
+        <p>Sridhar &amp; Usha</p>
 
-    <div class="popup-date">
-        December 18, 2026
+        <div class="popup-date">
+            December 18, 2026
+        </div>
+
     </div>
 
-</div>
+
+    <!-- JavaScript Connection -->
 
     <script src="script.js"></script>
 
 </body>
+
 </html>
