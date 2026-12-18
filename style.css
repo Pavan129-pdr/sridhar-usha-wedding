@@ -2489,3 +2489,49 @@ button {
         transition: none;
     }
 }
+
+/* Wedding Gallery - Correct Image Alignment */
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 40px auto 0;
+    padding: 0 20px;
+    align-items: center;
+}
+
+.gallery-container img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+
+    /* Prevent face and body cropping */
+    object-fit: contain;
+    object-position: center;
+
+    background: #fff;
+    border: 6px solid #ffffff;
+    box-sizing: border-box;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Tablet View */
+
+@media (max-width: 900px) {
+    .gallery-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile View */
+
+@media (max-width: 600px) {
+    .gallery-container {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        gap: 20px;
+    }
+}
